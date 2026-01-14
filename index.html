@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ultimate Waving & Spinning Cat Says Hi!</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #ff4500;
+            margin-top: 50px;
+        }
+        .cat {
+            width: 300px;
+            margin-top: 20px;
+            /* Multiple animations: slide, jump, paw wave, spin */
+            animation: waveSide 2s infinite alternate,
+                       jumpUp 1s infinite alternate,
+                       pawWave 0.5s infinite alternate,
+                       spinCat 4s infinite linear;
+            transform-origin: top center;
+        }
+
+        /* Slide left and right */
+        @keyframes waveSide {
+            0%   { transform: translateX(0px); }
+            50%  { transform: translateX(30px); }
+            100% { transform: translateX(0px); }
+        }
+
+        /* Jump up and down */
+        @keyframes jumpUp {
+            0%   { transform: translateY(0px); }
+            50%  { transform: translateY(-25px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Paw wave rotation */
+        @keyframes pawWave {
+            0%   { transform: rotate(0deg); }
+            25%  { transform: rotate(20deg); }
+            50%  { transform: rotate(-20deg); }
+            75%  { transform: rotate(20deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        /* Spin the cat around */
+        @keyframes spinCat {
+            0%   { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hi Mom! 👋</h1>
+    <img class="cat" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Waving Cat">
+</body>
+</html>
